@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OGNIVID Library — Documentation</title>
+<meta name="description" content="An Elementor plugin with 240+ ready-made page templates. Click the OGNIVID button in the editor, preview a template on desktop, tablet and mobile, and insert it with one click.">
+<link rel="icon" href="https://assets.ognivid.com/wp-content/uploads/2026/11/ognivid-favicon-128x128.png">
+<style>
+:root{--bg:#111;--card:#1a1a1a;--line:#2a2a2a;--txt:#e5e5e5;--muted:#a3a3a3;--acc:#82ff1f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.7 "Figtree",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.top{position:sticky;top:0;z-index:5;background:rgba(17,17,17,.95);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:62px}
+.brand{color:#fff;font-weight:800;letter-spacing:.5px}.brand i{color:var(--acc);font-style:normal}.brand span{color:var(--muted);font-weight:500}
+.lang{padding:5px 14px;border:1px solid var(--acc);border-radius:999px;font-size:14px;font-weight:600}
+.hero{padding:84px 0 48px;text-align:center;background:radial-gradient(ellipse at top,#1a2e0c 0,#111 65%)}
+.kicker{margin:0 0 10px;color:var(--acc);font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase}
+h1{margin:0 0 14px;color:#fff;font-size:56px;line-height:1.05;letter-spacing:-1px}
+.lead{max-width:760px;margin:0 auto 28px;color:var(--muted);font-size:18px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;font-weight:700;font-size:15px}
+.btn.p{background:var(--acc);color:#111}.btn.o{border:1px solid #3a3a3a;color:var(--txt)}.btn:hover{text-decoration:none;opacity:.9}
+.toc{margin:40px 0 0;padding:18px 22px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.toc ol{margin:6px 0 0;padding-left:20px;columns:2}
+section{padding:56px 0 8px}
+h2{margin:0 0 18px;color:#fff;font-size:30px;letter-spacing:-.4px}
+h3{margin:28px 0 14px;color:var(--acc);font-size:15px;letter-spacing:2px;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.card b{display:block;margin-bottom:6px;color:#fff;font-size:17px}.card p{margin:0;color:var(--muted);font-size:15px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+.steps .card:before{counter-increment:s;content:"0" counter(s);display:block;margin-bottom:8px;font-size:34px;font-weight:800;color:transparent;-webkit-text-stroke:1.4px var(--acc)}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.plan{padding:26px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.plan.hot{border:2px solid var(--acc)}
+.plan .tag{display:inline-block;margin-bottom:10px;padding:3px 10px;border:1px solid #3a5a1c;border-radius:999px;background:#14200a;color:var(--acc);font-size:12px;font-weight:800;text-transform:uppercase}
+.plan b{display:block;color:#fff;font-size:20px}.plan .pr{margin:6px 0 2px;color:#fff;font-size:34px;font-weight:800}
+.plan .pr small{color:var(--muted);font-size:14px;font-weight:500}.plan p{margin:0 0 16px;color:var(--muted)}
+.note{margin:0 0 18px;color:var(--muted)}
+details{margin-bottom:10px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+summary{cursor:pointer;padding:16px 20px;color:#fff;font-weight:600;list-style:none}summary::-webkit-details-marker{display:none}
+summary:after{content:"+";float:right;color:var(--acc)}details[open] summary:after{content:"−"}
+details p{margin:0;padding:0 20px 16px;color:var(--muted)}
+.cta{margin:64px 0 0;padding:56px 24px;text-align:center;background:var(--acc);color:#111}
+.cta h2{color:#111}.cta p{margin:0 0 22px;font-size:18px}.cta .btn{background:#111;color:#fff}
+footer{padding:26px 0;color:#737373;font-size:14px;text-align:center}
+@media(max-width:700px){h1{font-size:38px}.toc ol{columns:1}.lead{font-size:16px}}
+
+.plan .pr small{display:block;margin-top:2px;font-size:14px}.plan .pr{line-height:1.1}
+table.cmp{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+table.cmp th,table.cmp td{padding:12px 16px;border-bottom:1px solid var(--line);text-align:left}table.cmp th{color:#fff}
+table.cmp td:not(:first-child),table.cmp th:not(:first-child){text-align:center;width:24%}table.cmp tr:last-child td{border-bottom:0}
+ul.req{margin:0;padding-left:20px;color:var(--muted)}ul.req li{margin:6px 0}
+video{width:100%;border-radius:16px;border:1px solid var(--line);margin:8px 0 0;background:#000}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="https://assets.ognivid.com/downloads/ognivid-library/" target="_blank" rel="noopener"><i>●</i> OGNIVID <span>LIBRARY</span></a><a class="lang" href="id/OGNIVID-Library-Dokumentasi.html">Bahasa Indonesia</a></div></header>
+<div class="hero"><div class="wrap">
+<p class="kicker">Documentation · Version 1.1</p><h1>OGNIVID Library</h1><p class="lead">An Elementor plugin with 240+ ready-made page templates. Click the OGNIVID button in the editor, preview a template on desktop, tablet and mobile, and insert it with one click.</p>
+<div class="btns"><a class="btn p" href="https://assets.ognivid.com/downloads/ognivid-library/" target="_blank" rel="noopener">See the product</a><a class="btn o" href="#video">Watch the 30-second video</a></div>
+</div></div>
+<main class="wrap">
+<nav class="toc"><strong>Contents</strong><ol><li><a href="#what">What is OGNIVID Library?</a></li><li><a href="#features">Features</a></li><li><a href="#categories">Template categories</a></li><li><a href="#free">Free and Pro</a></li><li><a href="#use">How to use</a></li><li><a href="#license">License</a></li><li><a href="#requirements">Requirements</a></li><li><a href="#plans">Plans</a></li><li><a href="#faq">FAQ</a></li></ol></nav>
+<section id="what"><h2>What is OGNIVID Library?</h2><p>OGNIVID Library adds a green <strong>OGNIVID</strong> button to the “Drag widget here” area of the Elementor editor. It opens a library of complete page layouts that you can preview and insert into the page you are editing.</p><p>Templates use standard Elementor widgets, so everything stays editable: text, images, colours and layout. <strong>20 templates are free</strong>; the other templates are <strong>Pro</strong> and unlock with a license key.</p>
+<video id="video" src="https://assets.ognivid.com/wp-content/uploads/2026/11/ognivid-library-promo.webm" controls muted loop playsinline preload="metadata"></video></section>
+<section id="features"><h2>Features</h2><div class="grid"><div class="card"><b>One-click insert</b><p>Pick a template and click Insert. It is added where you clicked, even between existing sections.</p></div><div class="card"><b>Live preview</b><p>Open any template full size and switch between desktop, tablet and mobile before inserting it.</p></div><div class="card"><b>Search & categories</b><p>Filter by category, search by name, or show only Free templates.</p></div><div class="card"><b>Free & Pro badges</b><p>Each template shows whether it is Free or Pro, so you always know what you can insert.</p></div><div class="card"><b>New templates automatically</b><p>New templates appear in the library without a plugin update.</p></div><div class="card"><b>English & Indonesian</b><p>The plugin interface follows your site language.</p></div></div></section>
+<section id="categories"><h2>Template categories</h2><p class="note">Over 240 templates, with new ones added regularly. Free templates are included in every category.</p><div class="grid"><div class="card"><b>Affiliate Kit</b><p>Sales, opt-in, thank-you, confirmation and bonus pages, plus fashion layouts.</p></div><div class="card"><b>Biolink</b><p>Link-in-bio pages for creators and small businesses.</p></div><div class="card"><b>Coming Soon</b><p>Launch and maintenance pages.</p></div><div class="card"><b>Agency</b><p>Home, services, about and contact pages for agencies.</p></div><div class="card"><b>Portfolio</b><p>Personal and studio portfolios.</p></div><div class="card"><b>Service</b><p>Pages for service businesses.</p></div><div class="card"><b>UMKM</b><p>Pages for small and medium businesses.</p></div><div class="card"><b>Education</b><p>Course, school and training pages.</p></div></div></section>
+<section id="free"><h2>Free and Pro</h2><table class="cmp"><tr><th></th><th>Without license</th><th>With license</th></tr><tr><td>Insert Free templates</td><td>Yes</td><td>Yes</td></tr><tr><td>Insert Pro templates</td><td>—</td><td>Yes</td></tr><tr><td>Preview every template</td><td>Yes</td><td>Yes</td></tr><tr><td>Search, categories, Free filter</td><td>Yes</td><td>Yes</td></tr><tr><td>New templates</td><td>Yes</td><td>Yes</td></tr><tr><td>Support via WhatsApp</td><td>—</td><td>Yes</td></tr></table></section>
+<section id="use"><h2>How to use</h2><div class="steps"><div class="card"><b>Install</b><p>Install and activate Elementor (free). Then install OGNIVID Library: download the ZIP from My Account after purchase and upload it via Plugins → Add New → Upload Plugin.</p></div><div class="card"><b>Open the library</b><p>Edit a page with Elementor and click the green OGNIVID button in the “Drag widget here” area.</p></div><div class="card"><b>Preview</b><p>Click a template to open the preview and switch between desktop, tablet and mobile.</p></div><div class="card"><b>Insert</b><p>Click Insert. The template is added to your page; edit it like any other Elementor content.</p></div><div class="card"><b>Unlock Pro (optional)</b><p>Go to OGNIVID Library in wp-admin, paste your license key from My Account and click Activate.</p></div></div></section>
+<section id="license"><h2>License</h2><div class="grid"><div class="card"><b>Activation per website</b><p>Each plan allows a number of websites (1, 10 or 50). Activate the key on the OGNIVID Library page in wp-admin.</p></div><div class="card"><b>Move to another website</b><p>Click “Deactivate / change license” on the old site (or deactivate it in My Account), then activate it on the new one.</p></div><div class="card"><b>Pages stay</b><p>Templates you already inserted stay on your pages, even if the license is deactivated.</p></div><div class="card"><b>What is sent</b><p>Activating sends your license key and website address to assets.ognivid.com. See the <a href="https://assets.ognivid.com/privacy-policy/">Privacy Policy</a>.</p></div></div></section>
+<section id="requirements"><h2>Requirements</h2><ul class="req"><li>WordPress 6.0 or newer</li><li>Elementor (free) — Elementor Pro is not required</li><li>PHP 7.4 or newer</li><li>Outgoing HTTPS from your server to assets.ognivid.com</li></ul></section>
+<section id="plans"><h2>Plans</h2><p class="note">One-time payment, lifetime license, including every current and future template.</p><div class="plans"><div class="plan"><b>Personal</b><div class="pr">Rp 49.000 <small>one-time</small></div><p>1 website</p><a class="btn o" href="https://assets.ognivid.com/downloads/ognivid-library/#harga" target="_blank" rel="noopener">Choose plan</a></div><div class="plan hot"><span class="tag">Most popular</span><b>Freelancer</b><div class="pr">Rp 79.000 <small>one-time</small></div><p>10 websites</p><a class="btn p" href="https://assets.ognivid.com/downloads/ognivid-library/#harga" target="_blank" rel="noopener">Choose plan</a></div><div class="plan"><b>Agency</b><div class="pr">Rp 149.000 <small>one-time</small></div><p>50 websites</p><a class="btn o" href="https://assets.ognivid.com/downloads/ognivid-library/#harga" target="_blank" rel="noopener">Choose plan</a></div></div></section>
+<section id="faq"><h2>FAQ</h2><details><summary>Do I need Elementor Pro?</summary><p>No. The free version of Elementor is enough. Some templates use extra effects that are richer with Elementor Pro, but they work without it.</p></details><details><summary>Is it a subscription?</summary><p>No. You pay once and the license never expires, including new templates.</p></details><details><summary>The library does not load. What can I do?</summary><p>Click “Reload library” in the library window. Your server must be able to reach assets.ognivid.com over HTTPS.</p></details><details><summary>Will my page change if a template is updated later?</summary><p>No. A template is copied into your page when you insert it.</p></details><details><summary>How do I pay?</summary><p>By bank transfer. After checkout you see the payment details and a WhatsApp confirmation button. Files and the license key then appear in My Account.</p></details></section>
+</main>
+<div class="cta"><h2>Build your next page in minutes</h2><p>Lifetime license from Rp 49.000.</p><a class="btn" href="https://assets.ognivid.com/downloads/ognivid-library/" target="_blank" rel="noopener">See the product</a></div>
+<footer>OGNIVID Library · OGNIVID · support@ognivid.com</footer>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OGNIVID Library — Dokumentasi</title>
+<meta name="description" content="Plugin Elementor dengan 240+ template halaman siap pakai. Klik tombol OGNIVID di editor, lihat preview di desktop, tablet, dan HP, lalu masukkan dengan sekali klik.">
+<link rel="icon" href="https://assets.ognivid.com/wp-content/uploads/2026/11/ognivid-favicon-128x128.png">
+<style>
+:root{--bg:#111;--card:#1a1a1a;--line:#2a2a2a;--txt:#e5e5e5;--muted:#a3a3a3;--acc:#82ff1f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.7 "Figtree",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.top{position:sticky;top:0;z-index:5;background:rgba(17,17,17,.95);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:62px}
+.brand{color:#fff;font-weight:800;letter-spacing:.5px}.brand i{color:var(--acc);font-style:normal}.brand span{color:var(--muted);font-weight:500}
+.lang{padding:5px 14px;border:1px solid var(--acc);border-radius:999px;font-size:14px;font-weight:600}
+.hero{padding:84px 0 48px;text-align:center;background:radial-gradient(ellipse at top,#1a2e0c 0,#111 65%)}
+.kicker{margin:0 0 10px;color:var(--acc);font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase}
+h1{margin:0 0 14px;color:#fff;font-size:56px;line-height:1.05;letter-spacing:-1px}
+.lead{max-width:760px;margin:0 auto 28px;color:var(--muted);font-size:18px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;font-weight:700;font-size:15px}
+.btn.p{background:var(--acc);color:#111}.btn.o{border:1px solid #3a3a3a;color:var(--txt)}.btn:hover{text-decoration:none;opacity:.9}
+.toc{margin:40px 0 0;padding:18px 22px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.toc ol{margin:6px 0 0;padding-left:20px;columns:2}
+section{padding:56px 0 8px}
+h2{margin:0 0 18px;color:#fff;font-size:30px;letter-spacing:-.4px}
+h3{margin:28px 0 14px;color:var(--acc);font-size:15px;letter-spacing:2px;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.card b{display:block;margin-bottom:6px;color:#fff;font-size:17px}.card p{margin:0;color:var(--muted);font-size:15px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+.steps .card:before{counter-increment:s;content:"0" counter(s);display:block;margin-bottom:8px;font-size:34px;font-weight:800;color:transparent;-webkit-text-stroke:1.4px var(--acc)}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.plan{padding:26px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.plan.hot{border:2px solid var(--acc)}
+.plan .tag{display:inline-block;margin-bottom:10px;padding:3px 10px;border:1px solid #3a5a1c;border-radius:999px;background:#14200a;color:var(--acc);font-size:12px;font-weight:800;text-transform:uppercase}
+.plan b{display:block;color:#fff;font-size:20px}.plan .pr{margin:6px 0 2px;color:#fff;font-size:34px;font-weight:800}
+.plan .pr small{color:var(--muted);font-size:14px;font-weight:500}.plan p{margin:0 0 16px;color:var(--muted)}
+.note{margin:0 0 18px;color:var(--muted)}
+details{margin-bottom:10px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+summary{cursor:pointer;padding:16px 20px;color:#fff;font-weight:600;list-style:none}summary::-webkit-details-marker{display:none}
+summary:after{content:"+";float:right;color:var(--acc)}details[open] summary:after{content:"−"}
+details p{margin:0;padding:0 20px 16px;color:var(--muted)}
+.cta{margin:64px 0 0;padding:56px 24px;text-align:center;background:var(--acc);color:#111}
+.cta h2{color:#111}.cta p{margin:0 0 22px;font-size:18px}.cta .btn{background:#111;color:#fff}
+footer{padding:26px 0;color:#737373;font-size:14px;text-align:center}
+@media(max-width:700px){h1{font-size:38px}.toc ol{columns:1}.lead{font-size:16px}}
+
+.plan .pr small{display:block;margin-top:2px;font-size:14px}.plan .pr{line-height:1.1}
+table.cmp{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+table.cmp th,table.cmp td{padding:12px 16px;border-bottom:1px solid var(--line);text-align:left}table.cmp th{color:#fff}
+table.cmp td:not(:first-child),table.cmp th:not(:first-child){text-align:center;width:24%}table.cmp tr:last-child td{border-bottom:0}
+ul.req{margin:0;padding-left:20px;color:var(--muted)}ul.req li{margin:6px 0}
+video{width:100%;border-radius:16px;border:1px solid var(--line);margin:8px 0 0;background:#000}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="https://assets.ognivid.com/downloads/ognivid-library/" target="_blank" rel="noopener"><i>●</i> OGNIVID <span>LIBRARY</span></a><a class="lang" href="../OGNIVID-Library-Documentation.html">English</a></div></header>
+<div class="hero"><div class="wrap">
+<p class="kicker">Dokumentasi · Versi 1.1</p><h1>OGNIVID Library</h1><p class="lead">Plugin Elementor dengan 240+ template halaman siap pakai. Klik tombol OGNIVID di editor, lihat preview di desktop, tablet, dan HP, lalu masukkan dengan sekali klik.</p>
+<div class="btns"><a class="btn p" href="https://assets.ognivid.com/downloads/ognivid-library/" target="_blank" rel="noopener">Lihat produk</a><a class="btn o" href="#video">Tonton video 30 detik</a></div>
+</div></div>
+<main class="wrap">
+<nav class="toc"><strong>Daftar isi</strong><ol><li><a href="#what">Apa itu OGNIVID Library?</a></li><li><a href="#features">Fitur</a></li><li><a href="#categories">Kategori template</a></li><li><a href="#free">Gratis dan Pro</a></li><li><a href="#use">Cara memakai</a></li><li><a href="#license">Lisensi</a></li><li><a href="#requirements">Persyaratan</a></li><li><a href="#plans">Paket</a></li><li><a href="#faq">FAQ</a></li></ol></nav>
+<section id="what"><h2>Apa itu OGNIVID Library?</h2><p>OGNIVID Library menambahkan tombol hijau <strong>OGNIVID</strong> di area “Drag widget here” pada editor Elementor. Tombol ini membuka library berisi layout halaman lengkap yang bisa dilihat dan dimasukkan ke halaman yang sedang Anda edit.</p><p>Template memakai widget Elementor standar, jadi semuanya tetap bisa diedit: teks, gambar, warna, dan tata letak. <strong>20 template gratis</strong>; template lainnya bertanda <strong>Pro</strong> dan dibuka dengan license key.</p>
+<video id="video" src="https://assets.ognivid.com/wp-content/uploads/2026/11/ognivid-library-promo.webm" controls muted loop playsinline preload="metadata"></video></section>
+<section id="features"><h2>Fitur</h2><div class="grid"><div class="card"><b>Insert sekali klik</b><p>Pilih template lalu klik Insert. Template masuk di posisi yang Anda klik, bahkan di antara section yang sudah ada.</p></div><div class="card"><b>Preview langsung</b><p>Buka template dalam ukuran penuh dan ganti tampilan desktop, tablet, dan HP sebelum memasukkannya.</p></div><div class="card"><b>Pencarian & kategori</b><p>Filter per kategori, cari berdasarkan nama, atau tampilkan template Gratis saja.</p></div><div class="card"><b>Badge Gratis & Pro</b><p>Setiap template menunjukkan apakah Gratis atau Pro, sehingga jelas mana yang bisa dimasukkan.</p></div><div class="card"><b>Template baru otomatis</b><p>Template baru muncul di library tanpa perlu update plugin.</p></div><div class="card"><b>Inggris & Indonesia</b><p>Tampilan plugin mengikuti bahasa situs Anda.</p></div></div></section>
+<section id="categories"><h2>Kategori template</h2><p class="note">Lebih dari 240 template, dan terus bertambah. Setiap kategori punya template gratis.</p><div class="grid"><div class="card"><b>Affiliate Kit</b><p>Halaman jualan, opt-in, terima kasih, konfirmasi, dan bonus, plus layout fashion.</p></div><div class="card"><b>Biolink</b><p>Halaman link-in-bio untuk kreator dan usaha kecil.</p></div><div class="card"><b>Coming Soon</b><p>Halaman peluncuran dan maintenance.</p></div><div class="card"><b>Agency</b><p>Halaman beranda, layanan, tentang, dan kontak untuk agency.</p></div><div class="card"><b>Portfolio</b><p>Portfolio pribadi dan studio.</p></div><div class="card"><b>Service</b><p>Halaman untuk bisnis jasa.</p></div><div class="card"><b>UMKM</b><p>Halaman untuk usaha kecil dan menengah.</p></div><div class="card"><b>Education</b><p>Halaman kursus, sekolah, dan pelatihan.</p></div></div></section>
+<section id="free"><h2>Gratis dan Pro</h2><table class="cmp"><tr><th></th><th>Tanpa lisensi</th><th>Dengan lisensi</th></tr><tr><td>Memasukkan template Gratis</td><td>Ya</td><td>Ya</td></tr><tr><td>Memasukkan template Pro</td><td>—</td><td>Ya</td></tr><tr><td>Preview semua template</td><td>Ya</td><td>Ya</td></tr><tr><td>Pencarian, kategori, filter Gratis</td><td>Ya</td><td>Ya</td></tr><tr><td>Template baru</td><td>Ya</td><td>Ya</td></tr><tr><td>Bantuan via WhatsApp</td><td>—</td><td>Ya</td></tr></table></section>
+<section id="use"><h2>Cara memakai</h2><div class="steps"><div class="card"><b>Pasang</b><p>Pasang dan aktifkan Elementor (gratis). Lalu pasang OGNIVID Library: unduh ZIP dari Akun Saya setelah pembelian, kemudian upload lewat Plugins → Add New → Upload Plugin.</p></div><div class="card"><b>Buka library</b><p>Edit halaman dengan Elementor, lalu klik tombol hijau OGNIVID di area “Drag widget here”.</p></div><div class="card"><b>Preview</b><p>Klik template untuk membuka preview, lalu ganti tampilan desktop, tablet, dan HP.</p></div><div class="card"><b>Insert</b><p>Klik Insert. Template masuk ke halaman dan bisa diedit seperti konten Elementor lainnya.</p></div><div class="card"><b>Buka Pro (opsional)</b><p>Buka menu OGNIVID Library di wp-admin, tempel license key dari Akun Saya, lalu klik Activate.</p></div></div></section>
+<section id="license"><h2>Lisensi</h2><div class="grid"><div class="card"><b>Aktivasi per website</b><p>Setiap paket berlaku untuk sejumlah website (1, 10, atau 50). Aktifkan key di halaman OGNIVID Library di wp-admin.</p></div><div class="card"><b>Pindah ke website lain</b><p>Klik “Deactivate / change license” di website lama (atau nonaktifkan dari Akun Saya), lalu aktifkan di website baru.</p></div><div class="card"><b>Halaman tetap aman</b><p>Template yang sudah dimasukkan tetap ada di halaman Anda, meskipun lisensi dinonaktifkan.</p></div><div class="card"><b>Data yang dikirim</b><p>Aktivasi mengirim license key dan alamat website ke assets.ognivid.com. Lihat <a href="https://assets.ognivid.com/privacy-policy/">Kebijakan Privasi</a>.</p></div></div></section>
+<section id="requirements"><h2>Persyaratan</h2><ul class="req"><li>WordPress 6.0 atau lebih baru</li><li>Elementor (gratis) — tidak butuh Elementor Pro</li><li>PHP 7.4 atau lebih baru</li><li>Koneksi HTTPS keluar dari server ke assets.ognivid.com</li></ul></section>
+<section id="plans"><h2>Paket</h2><p class="note">Sekali bayar, lisensi selamanya, termasuk semua template sekarang dan yang akan datang.</p><div class="plans"><div class="plan"><b>Personal</b><div class="pr">Rp 49.000 <small>sekali bayar</small></div><p>1 website</p><a class="btn o" href="https://assets.ognivid.com/downloads/ognivid-library/#harga" target="_blank" rel="noopener">Pilih paket</a></div><div class="plan hot"><span class="tag">Paling populer</span><b>Freelancer</b><div class="pr">Rp 79.000 <small>sekali bayar</small></div><p>10 website</p><a class="btn p" href="https://assets.ognivid.com/downloads/ognivid-library/#harga" target="_blank" rel="noopener">Pilih paket</a></div><div class="plan"><b>Agency</b><div class="pr">Rp 149.000 <small>sekali bayar</small></div><p>50 website</p><a class="btn o" href="https://assets.ognivid.com/downloads/ognivid-library/#harga" target="_blank" rel="noopener">Pilih paket</a></div></div></section>
+<section id="faq"><h2>FAQ</h2><details><summary>Apakah butuh Elementor Pro?</summary><p>Tidak. Elementor versi gratis sudah cukup. Beberapa template punya efek tambahan yang lebih lengkap dengan Elementor Pro, tetapi tetap berjalan tanpanya.</p></details><details><summary>Apakah berlangganan?</summary><p>Tidak. Cukup bayar sekali dan lisensinya berlaku selamanya, termasuk template baru.</p></details><details><summary>Library tidak muncul, apa yang harus dilakukan?</summary><p>Klik “Muat ulang library” di jendela library. Server Anda harus bisa terhubung ke assets.ognivid.com lewat HTTPS.</p></details><details><summary>Apakah halaman saya berubah kalau template diperbarui?</summary><p>Tidak. Template disalin ke halaman Anda saat dimasukkan.</p></details><details><summary>Bagaimana cara membayar?</summary><p>Transfer bank. Setelah checkout, Anda melihat detail pembayaran dan tombol konfirmasi WhatsApp. File dan license key lalu muncul di Akun Saya.</p></details></section>
+</main>
+<div class="cta"><h2>Bangun halaman berikutnya dalam hitungan menit</h2><p>Lisensi selamanya mulai Rp 49.000.</p><a class="btn" href="https://assets.ognivid.com/downloads/ognivid-library/" target="_blank" rel="noopener">Lihat produk</a></div>
+<footer>OGNIVID Library · OGNIVID · support@ognivid.com</footer>
+</body>
+</html>
